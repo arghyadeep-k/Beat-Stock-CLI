@@ -1,0 +1,22 @@
+[project]
+name = "stock-research"
+version = "0.1.0"
+description = "CLI tool for fundamental and technical analysis of stocks"
+requires-python = ">=3.9"
+dependencies = [
+    "yfinance>=0.2.40",
+    "pandas>=2.0",
+    "numpy>=1.24",
+    "rich>=13.0",
+    "typer>=0.12",
+]
+
+[project.scripts]
+stockcli = "stock_research.cli:app"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["stock_research*"]
